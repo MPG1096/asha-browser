@@ -1,0 +1,10 @@
+Manifest-Version: 1.0
+MIDlet-Name: Asha Browser
+MIDlet-Version: 3.0.5
+MIDlet-Vendor: Asha Labs
+MIDlet-1: Asha Browser,,AshaBrowser
+MicroEdition-Configuration: CLDC-1.1
+MicroEdition-Profile: MIDP-2.0
+MIDlet-Permissions: javax.microedition.io.Connector.http
+MIDlet-Permissions-Opt: javax.microedition.io.Connector.file.read, javax.microedition.io.Connector.file.write
+

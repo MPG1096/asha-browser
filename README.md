@@ -1,3 +1,6 @@
+<img width="600" height="450" alt="WKGCKajNBwLxyqPLUyyaDwHGyz3IxdJ340D-8tFijv2kswcE7iAS9SVhGD3mxpIiiR06zgYeG_6vrqUnIPpjLBWFLu9uyy5gCIBIvu5vJ58F5KImG3gY6rTrbsVvlV6NIXxipgX-5kg7jKa_41AmVjbXFWNqXGYdmYbA77fODaol-xvGOCQh_Af8p6JKoyvy" src="https://github.com/user-attachments/assets/225868f3-d206-4766-ae4d-11ab2be39344" />
+<img width="550" height="550" alt="rTUgy8lxyEbIcSGeCG0tiPkr8uToZAUxsx2DqJsMuNJnfNOdpbVpWpDcnTcMp1-Yhb-tSo1LwZDzZnDwtoyjs4qx3jCjre0RHEfK_FXDdj-xzwH8lUgB-66Fxg9eBS1056cAjFZkJdTE1CBphFMXMW7Y94PiOQyA9WAFeFxwNbaqanAwd3s2V2u8WoAPq_Nl" src="https://github.com/user-attachments/assets/be5c0f86-e22c-442b-83cb-74b731b00258" />
+
 # Asha Browser
 
 **Bringing the modern web back to legacy mobile phones.**
